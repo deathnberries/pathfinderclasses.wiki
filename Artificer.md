@@ -78,7 +78,6 @@ ARTIFICER FEATS
 
 At 1st level and every even numbered after that, you gain an artificer class feat.
 
----
 
 SKILL FEATS
 
@@ -105,6 +104,7 @@ ANCESTRY FEATS
 
 In addition to the ancestry feat you started with, you gain another feat at level 5, and every 4 after that. List of ancestry feats are found in Chapter 2 in your ancestry’s entry.
 
+---
 
 SPECIALTY FEATS	
 
