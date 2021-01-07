@@ -24,7 +24,6 @@ Trained in a number of skills equal to 3 plus your Intelligence modifier
 Level	Class Features
 
 | 1  | Ancestry and background, initial proficiencies, specialization, artificer feats |
-|----|---------------------------------------------------------------------------------|
 | 2  | Artificer feat, skill feat                                                      |
 | 3  | General feat, ancestry feat, skill increase, specialty feat                     |
 | 4  | Artificer feat, skill feat                                                      |
