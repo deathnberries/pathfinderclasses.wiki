@@ -45,41 +45,41 @@ Trained in a number of skills equal to 3 plus your Intelligence modifier
 | 20    	| Ability boost, artificer feat, skill feat                                       	|
 
 
-Class Features
+**Class Features**
 
 You gain these abilities as an artificer. Abilities gained at higher levels list the levels at which you gain them next to the features’ names.
 
 
-ANCESTRY AND BACKGROUND
+**ANCESTRY AND BACKGROUND**
 
 In addition to the abilities provided by your class 1st level, you have the benefits of your selected ancestry and background, as described in Chapter 2.
 
 
-INITIAL PROFICIENCIES
+**INITIAL PROFICIENCIES**
 
 At 1st level, you gain a number of proficiencies that represent your basic training. These proficiencies are noted at the start of this class.
 
 
-TINKERING
+**Craft Munitions**
 
-You’ve learned how to create extraordinary out of the mundane. To use this ability you must have artisan’s tools in hand.
+-You may craft ammunition arrows, bolts, or bullets granted you have the basic materials to do so. Amount crafted is the Xd8, where X is the number of points above a successful DC15 crafting check. 
 
--Craft ammunition you may craft arrows, bolts, or bullets granted you have the basic materials to do so. Amount crafted is the Xd8, where X is the number of points above a successful DC15 crafting check. 
+**Repair**
 
 -Repair damaged, but not destroyed objects. Such as damaged weapons, wagons, gates, etc.
 
-SPECIALIZATIONS
+**SPECIALIZATIONS**
 
 Chose a specialization from either Armorer, Artillerist, or Weaponsmith. Your choice grants bonuses at levels 5, 9, and 15.
 
 ---
 
-ARTIFICER FEATS
+**ARTIFICER FEATS**
 
 At 1st level and every even numbered after that, you gain an artificer class feat.
 
 
-SKILL FEATS
+**SKILL FEATS**
 
 At level 2 and every 2 after that, you gain a skill feat. Skill feats can be found in Chapter 5 and have the skill trait. You must be trained or better in the corresponding skill to select that feat.
 
