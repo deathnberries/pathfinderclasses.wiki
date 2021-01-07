@@ -19,7 +19,7 @@ Perception: Trained in Perception
 
 Skills: Trained in Crafting
 
-           Trained in a number of skills equal to 3 plus your Intelligence modifier
+Trained in a number of skills equal to 3 plus your Intelligence modifier
 
 Level	Class Features
 
