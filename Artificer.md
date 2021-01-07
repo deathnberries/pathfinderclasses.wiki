@@ -21,28 +21,28 @@ __**Proficiencies**__
 
 Trained in a number of skills equal to 3 plus your Intelligence modifier
 
-Level	Class Features
-
-| 1  | Ancestry and background, initial proficiencies, specialization, artificer feats |
-| 2  | Artificer feat, skill feat                                                      |
-| 3  | General feat, ancestry feat, skill increase, specialty feat                     |
-| 4  | Artificer feat, skill feat                                                      |
-| 5  | Ability boost, ancestry feat, skill increase, specialty feat                    |
-| 6  | Artificer feat, skill feat                                                      |
-| 7  | Flash of Genius, general feat, skill increase, iron will                        |
-| 8  | Artificer feat, skill feat                                                      |
-| 9  | Specialty feat, alertness, ancestry feat, skill increase                        |
-| 10 | Ability boost, artificer feat, skill feat                                       |
-| 11 | General feat, juggernaut, field crafting, skill increase                        |
-| 12 | Artificer feat, skill feat                                                      |
-| 13 | Ancestry feat, light armor expertise, skill increase, weapon specialization     |
-| 14 | Artificer feat, skill feat                                                      |
-| 15 | Ability boost, specialty feat, evasion, general feat, skill increase            |
-| 16 | Artificer feat, skill feat                                                      |
-| 17 | Specialization Mastery, ancestry feat, master craftsman, skill increase         |
-| 18 | Artificer feat, skill feat                                                      |
-| 19 | General feat, light armor mastery, skill increase                               |
-| 20 | Ability boost, artificer feat, skill feat                                       |
+| Level 	| Class Features                                                                  	|
+|-------	|---------------------------------------------------------------------------------	|
+| 1     	| Ancestry and background, initial proficiencies, specialization, artificer feats 	|
+| 2     	| Artificer feat, skill feat                                                      	|
+| 3     	| General feat, ancestry feat, skill increase, specialty feat                     	|
+| 4     	| Artificer feat, skill feat                                                      	|
+| 5     	| Ability boost, ancestry feat, skill increase, specialty feat                    	|
+| 6     	| Artificer feat, skill feat                                                      	|
+| 7     	| Flash of Genius, general feat, skill increase, iron will                        	|
+| 8     	| Artificer feat, skill feat                                                      	|
+| 9     	| Specialty feat, alertness, ancestry feat, skill increase                        	|
+| 10    	| Ability boost, artificer feat, skill feat                                       	|
+| 11    	| General feat, juggernaut, field crafting, skill increase                        	|
+| 12    	| Artificer feat, skill feat                                                      	|
+| 13    	| Ancestry feat, light armor expertise, skill increase, weapon specialization     	|
+| 14    	| Artificer feat, skill feat                                                      	|
+| 15    	| Ability boost, specialty feat, evasion, general feat, skill increase            	|
+| 16    	| Artificer feat, skill feat                                                      	|
+| 17    	| Specialization Mastery, ancestry feat, master craftsman, skill increase         	|
+| 18    	| Artificer feat, skill feat                                                      	|
+| 19    	| General feat, light armor mastery, skill increase                               	|
+| 20    	| Ability boost, artificer feat, skill feat                                       	|
 
 
 Class Features
