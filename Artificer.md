@@ -1,67 +1,49 @@
-Hit Dice 1d8 per artificer level
+**Hit Dice** 1d8 per artificer level
 
-Hit Points at 1st Level 8 + Constitution modifier
+**Hit Points** at 1st Level 8 + Constitution modifier
 
-Hit Points at Higher Levels 1d8 (or 5) + Constitution modifier per artificer level
+**Hit Points at Higher Levels** 1d8 (or 5) + Constitution modifier per artificer level
 
-*Key Ability* Intelligence
+**Key Ability** Intelligence
 
 
-Proficiencies
+__**Proficiencies**__
 
-Armor: Light Armor, medium armor, shields
+**Armor**: Light Armor, medium armor, shields
 
-Weapons: Simple Weapons
+**Weapons**: Simple Weapons
 
-Saving Throws: Expert in Fortitude and Will
+**Saving Throws**: Expert in Fortitude and Will
 
-Perception: Trained in Perception
+**Perception**: Trained in Perception
 
-Skills: Trained in Crafting
+**Skills**: Trained in Crafting
 
 Trained in a number of skills equal to 3 plus your Intelligence modifier
 
 Level	Class Features
 
-1	Ancestry and background, initial proficiencies, specialization, artificer feats
-
-2	Artificer feat, skill feat
-
-3	General feat, skill increase
-
-4	Artificer feat, skill feat
-
-5	Ability boost, ancestry feat, skill increase, specialty feat
-
-6	Artificer feat, skill feat
-
-7	Flash of Genius, general feat, skill increase, iron will
-
-8	Artificer feat, skill feat
-
-9	Specialty feat, alertness, ancestry feat, skill increase
-
-10	Ability boost, artificer feat, skill feat
-
-11	General feat, juggernaut, field crafting, skill increase
-
-12	Artificer feat, skill feat
-
-13	Ancestry feat, specialization discovery, light armor expertise, skill increase, weapon specialization
-
-14	Artificer feat, skill feat
-
-15	Ability boosts, specialty feat, evasion, general feat, skill increase
-
-16	Artificer feat, skill feat
-
-17	Specialization Mastery, ancestry feat, master craftsman, skill increase
-
-18	Artificer feat, skill feat
-
-19	General feat, light armor mastery, skill increase
-
-20	Ability boosts, artificer feat, skill feat
+| 1  | Ancestry and background, initial proficiencies, specialization, artificer feats |
+|----|---------------------------------------------------------------------------------|
+| 2  | Artificer feat, skill feat                                                      |
+| 3  | General feat, ancestry feat, skill increase, specialty feat                     |
+| 4  | Artificer feat, skill feat                                                      |
+| 5  | Ability boost, ancestry feat, skill increase, specialty feat                    |
+| 6  | Artificer feat, skill feat                                                      |
+| 7  | Flash of Genius, general feat, skill increase, iron will                        |
+| 8  | Artificer feat, skill feat                                                      |
+| 9  | Specialty feat, alertness, ancestry feat, skill increase                        |
+| 10 | Ability boost, artificer feat, skill feat                                       |
+| 11 | General feat, juggernaut, field crafting, skill increase                        |
+| 12 | Artificer feat, skill feat                                                      |
+| 13 | Ancestry feat, light armor expertise, skill increase, weapon specialization     |
+| 14 | Artificer feat, skill feat                                                      |
+| 15 | Ability boost, specialty feat, evasion, general feat, skill increase            |
+| 16 | Artificer feat, skill feat                                                      |
+| 17 | Specialization Mastery, ancestry feat, master craftsman, skill increase         |
+| 18 | Artificer feat, skill feat                                                      |
+| 19 | General feat, light armor mastery, skill increase                               |
+| 20 | Ability boost, artificer feat, skill feat                                       |
 
 
 Class Features
