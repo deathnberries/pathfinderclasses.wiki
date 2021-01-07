@@ -72,11 +72,13 @@ SPECIALIZATIONS
 
 Chose a specialization from either Armorer, Artillerist, or Weaponsmith. Your choice grants bonuses at levels 5, 9, and 15.
 
+---
 
 ARTIFICER FEATS
 
 At 1st level and every even numbered after that, you gain an artificer class feat.
 
+---
 
 SKILL FEATS
 
