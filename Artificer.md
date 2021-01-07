@@ -108,43 +108,43 @@ In addition to the ancestry feat you started with, you gain another feat at leve
 
 SPECIALTY FEATS	
 
-Armorer – Increase all armor proficiencies by 1 level.
+__**Armorer**__ – Increase all armor proficiencies by 1 level.
 
-Level 5 armorer feature – 
+**Level 5 armorer feature** – 
 
-Custom Dampening - You have advantage on Stealth checks, if your armor would normally impose disadvantage the affects cancel each other out.
+**Custom Dampening** - You have advantage on Stealth checks, if your armor would normally impose disadvantage the affects cancel each other out.
 
-Extra Attack – You can attack twice, rather than once, whenever you take the Attack action on your turn.
+**Extra Attack** – You can attack twice, rather than once, whenever you take the Attack action on your turn.
 
-Level 9 armorer feature -
+**Level 9 armorer feature** -
 
-Armor modification – You modify your armor to better suit your movements. Add 2 your AC
+**Armor modification** – You modify your armor to better suit your movements. Add 2 your AC
 
-Level 15 armorer feature –
+**Level 15 armorer feature** –
 
-Armor  Mastery – add an additional level to each of your armor proficiencies.
+**Armor Mastery** – add an additional level to each of your armor proficiencies.
 
-Legendary Armorsmith – If you possess a Legendary Armor Proficiency ie. Light whenever you don armor that you have crafted you gain the Legendary Proficiency for that armor type.
-
-
-Blacksmith – add 1 proficiency level to Simple and Martial Melee Weapons
-
-Level 5 blacksmith feature - 
-
-Enhanced Weapons - +1 attack and damage rolls. Increases to +2 at level 10.
-
-Extra Attack – You can attack twice, rather than once, whenever you take the Attack action on your turn.
+**Legendary Armorsmith** – If you possess a Legendary Armor Proficiency ie. Light whenever you don armor that you have crafted you gain the Legendary Proficiency for that armor type.
 
 
-*Level 9 blacksmith feature* - 
+__**Blacksmith**__ – add 1 proficiency level to Simple and Martial Melee Weapons
 
-_Weapons expert_ – add 1 proficiency level to Simple and Martial Melee Weapons
+**Level 5 blacksmith features** - 
+
+**Enhanced Weapons** - +1 attack and damage rolls. Increases to +2 at level 10.
+
+**Extra Attack** – You can attack twice, rather than once, whenever you take the Attack action on your turn.
 
 
-*Level 15 blacksmith feature* – 
-_Enchant Weapons_ – Through experiments with arcane arts you have learned how to enchant your weaponry. All weapons you use count as magical.
-Legendary Blacksmith – If you posses a Legendary Weapon Proficiency ie. Daggers whenever you use a weapon that you have crafted you gain the Legendary Proficiency for that weapon.
+**Level 9 blacksmith feature** - 
+
+**Weapons expert** – add 1 proficiency level to Simple and Martial Melee Weapons
 
 
-_Artillerist_ – add 1 proficiency level simple and martial ranged weapons
+**Level 15 blacksmith feature** – 
+**Enchant Weapons** – Through experiments with arcane arts you have learned how to enchant your weaponry. All weapons you use count as magical.
+**Legendary Blacksmith** – If you posses a Legendary Weapon Proficiency ie. Daggers whenever you use a weapon that you have crafted you gain the Legendary Proficiency for that weapon.
+
+
+**Artillerist** – add 1 proficiency level simple and martial ranged weapons
 
