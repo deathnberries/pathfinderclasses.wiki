@@ -62,7 +62,7 @@ At 1st level, you gain a number of proficiencies that represent your basic train
 
 **Craft Munitions** specialty skill
 
-You may craft ammunition arrows, bolts, or bullets granted you have the basic materials to do so. Make a crafting munitions roll and consult the following table. On a successful roll create xd6 ammo, where x is equal to your __Craft Munitions modifier__
+You may craft ammunition arrows, bolts, or bullets granted you have the basic materials to do so. Make a crafting munitions roll and consult the following table. On a successful roll create Xd6 ammo, where X is equal to your __Craft Munitions modifier__
 
 | Skill Check  	| Quality of Ammunition                                                                                  	|
 |--------------	|--------------------------------------------------------------------------------------------------------	|
@@ -160,7 +160,7 @@ __**Blacksmith**__ – add 1 proficiency level to Simple and Martial Melee Weapo
 **Rangefinder** - as a siege expert the artillerist is no stranger to striking objects at a great distance.
 Divide ranged attack penalties by half.
 
-**Munitions Expert** On a successful skill check craft xd10 ammunition, where x is equal to your __Craft Munitions modifier__ + 1
+**Munitions Expert** On a successful skill check craft Xd8 ammunition, where X is equal to your __Craft Munitions modifier__ + 1
 | Skill Check  	| Quality of Ammunition                                                                                  	|
 |--------------	|--------------------------------------------------------------------------------------------------------	|
 | 1 thru 8     	| Attempt is botched and the materials are wasted                                                        	|
