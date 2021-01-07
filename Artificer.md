@@ -62,11 +62,11 @@ At 1st level, you gain a number of proficiencies that represent your basic train
 
 **Craft Munitions**
 
--You may craft ammunition arrows, bolts, or bullets granted you have the basic materials to do so. Amount crafted is the Xd8, where X is the number of points above a successful DC15 crafting check. 
+You may craft ammunition arrows, bolts, or bullets granted you have the basic materials to do so. Amount crafted is the Xd8, where X is the number of points above a successful DC15 crafting check. 
 
 **Repair**
 
--Repair damaged, but not destroyed objects. Such as damaged weapons, wagons, gates, etc.
+Repair damaged, but not destroyed objects. Such as damaged weapons, wagons, gates, etc.
 
 **SPECIALIZATIONS**
 
