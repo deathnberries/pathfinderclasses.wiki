@@ -60,9 +60,16 @@ In addition to the abilities provided by your class 1st level, you have the bene
 At 1st level, you gain a number of proficiencies that represent your basic training. These proficiencies are noted at the start of this class.
 
 
-**Craft Munitions**
+**Craft Munitions** skill
 
-You may craft ammunition arrows, bolts, or bullets granted you have the basic materials to do so. Amount crafted is the Xd8, where X is the number of points above a successful DC15 crafting check. 
+You may craft ammunition arrows, bolts, or bullets granted you have the basic materials to do so. Make a crafting munitions roll and consult the following table
+
+| Skill Check  	| Quality of Ammunition                                                                                  	|
+|--------------	|--------------------------------------------------------------------------------------------------------	|
+| 1 thru 10    	| Attempt is botched and the materials are wasted                                                        	|
+| 11 thru 15   	| Your attempt at crafting ammunition succeeds, but the quality is shoddy. -1 to attack and damage rolls 	|
+| 16 thru 20   	| You successfully craft basic ammunition                                                                	|
+| 20 and above 	| You are able to craft pristine ammunition. +1 to attack and damage rolls                               	|
 
 **Repair**
 
