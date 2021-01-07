@@ -1,6 +1,7 @@
-Hit Dice 1d8 per artificer level
+****Hit Dice 1d8 per artificer level
 Hit Points at 1st Level 8 + Constitution modifier
 Hit Points at Higher Levels 1d8 (or 5) + Constitution modifier per artificer level
+*Key Ability* Intelligence
 
 Proficiencies
 Armor: Light Armor, medium armor, shields
