@@ -60,16 +60,16 @@ In addition to the abilities provided by your class 1st level, you have the bene
 At 1st level, you gain a number of proficiencies that represent your basic training. These proficiencies are noted at the start of this class.
 
 
-**Craft Munitions** skill
+**Craft Munitions** specialty skill
 
-You may craft ammunition arrows, bolts, or bullets granted you have the basic materials to do so. Make a crafting munitions roll and consult the following table
+You may craft ammunition arrows, bolts, or bullets granted you have the basic materials to do so. Make a crafting munitions roll and consult the following table. On a successful roll create xd6 ammo, where x is equal to your __Craft Munitions modifier__
 
 | Skill Check  	| Quality of Ammunition                                                                                  	|
 |--------------	|--------------------------------------------------------------------------------------------------------	|
 | 1 thru 10    	| Attempt is botched and the materials are wasted                                                        	|
 | 11 thru 15   	| Your attempt at crafting ammunition succeeds, but the quality is shoddy. -1 to attack and damage rolls 	|
 | 16 thru 20   	| You successfully craft basic ammunition                                                                	|
-| 20 and above 	| You are able to craft pristine ammunition. +1 to attack and damage rolls                               	|
+| 20 and above 	| You are able to craft  ammunition. +1 to attack and damage rolls                               	|
 
 **Repair**
 
@@ -91,29 +91,29 @@ At 1st level and every even numbered after that, you gain an artificer class fea
 At level 2 and every 2 after that, you gain a skill feat. Skill feats can be found in Chapter 5 and have the skill trait. You must be trained or better in the corresponding skill to select that feat.
 
 
-GENERAL FEATS
+**GENERAL FEATS**
 
 At level 3 and every 4 after that, you gain a general feat. General feats are listed in Chapter 5.
 
-SKILL INCREASES
+**SKILL INCREASES**
 
 At level 3 and every 2 after that, you gain a skill increase. You can use this to either increase your proficiency in an untrained skill to trained, or increase one skill you’re already trained in to expert.
 
--At level 7 you can increase a skill you’re an expert in to master, and at 15 you can then increase a rank to legendary if you’re a master.
+At level 7 you can increase a skill you’re an expert in to master, and at 15 you can then increase a rank to legendary if you’re a master.
 
 
-ABILITY BOOSTS
+**ABILITY BOOSTS**
 
 At level 5 and every 5 after that, you increase four different ability scores. You can increase a score to above 18. However the boost only increases by 1 if the ability is 18 or above.
 
 
-ANCESTRY FEATS
+**ANCESTRY FEATS**
 
 In addition to the ancestry feat you started with, you gain another feat at level 5, and every 4 after that. List of ancestry feats are found in Chapter 2 in your ancestry’s entry.
 
 ---
 
-SPECIALTY FEATS	
+**SPECIALTY FEATS**	
 
 __**Armorer**__ – Increase all armor proficiencies by 1 level.
 
@@ -155,3 +155,16 @@ __**Blacksmith**__ – add 1 proficiency level to Simple and Martial Melee Weapo
 
 **Artillerist** – add 1 proficiency level simple and martial ranged weapons
 
+**Level 5 artillerist features** 
+
+**Rangefinder** - as a siege expert the artillerist is no stranger to striking objects at a great distance.
+Divide ranged attack penalties by half.
+
+**Munitions Expert** On a successful skill check craft xd10 ammunition, where x is equal to your __Craft Munitions modifier__ + 1
+| Skill Check  	| Quality of Ammunition                                                                                  	|
+|--------------	|--------------------------------------------------------------------------------------------------------	|
+| 1 thru 8     	| Attempt is botched and the materials are wasted                                                        	|
+| 9 thru 12    	| Your attempt at crafting ammunition succeeds, but the quality is shoddy. -1 to attack and damage rolls 	|
+| 13 thru 17   	| You successfully craft basic ammunition                                                                	|
+| 18 thru 22   	| You craft pristine ammunition. +1 to attack and damage rolls                                           	|
+| 22 and above 	| You are able to create master crafted ammunition. Add +2 to attack and damage rolls                    	|
