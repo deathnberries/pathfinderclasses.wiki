@@ -19,20 +19,15 @@ __**Proficiencies**__
 
 **Skills** Trained in Acrobatics and Performance
 
-
 as well as a number of additional skills equal to 4 plus your Int modifier
 
 
 __**Performance Dance**__
 
 You can infuse your performances mystical energy to create unique dance steps.
-
 Steps require the use of the _Performance_ skill in order to unleash them. Ki
-
 points are required to unleash any dance step. You start of with 1 _Ki_ point
-
 and are required to meditate 10 minutes per point to recharge your _Ki_. Your
-
 _Ki_ pool is equal to 1/2 your level plus 2.
 
 
@@ -68,7 +63,6 @@ You gain these abilities as a Wardancer. Abilities gained at higher levels list 
 **ANCESTRY AND BACKGROUND**
 
 In addition to the abilities provided by your class 1st level, you have the benefits of your selected ancestry and background, as described in Chapter 2.
-
 In addition you gain another ancestry feat at level 5 and every 4 after that.
 
 
