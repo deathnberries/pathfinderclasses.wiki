@@ -113,6 +113,7 @@ modifier) _Perception_ check. Any creature that fails has a -2 to hit as long as
 they remain within your dance radius.
 
 __**Wardancer Feats**__
+
 At 1st level and every 2 after that, you gain a wardancer class feat
 
 _**Skill Feats**__
