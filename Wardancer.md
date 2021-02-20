@@ -69,118 +69,75 @@ In addition you gain another ancestry feat at level 5 and every 4 after that.
 **INITIAL PROFICIENCIES**
 
 At 1st level, you gain a number of proficiencies that represent your basic training. These proficiencies are noted at the start of this class.
-
 **Side Step** (Reaction)
-
 _Trigger_ A creature targets you with an attack and you can see the attacker.
-
 _Requirements_ You are not grappled
-
 You quickly step to the side of an attack, add +2 AC against the attack
-
 
 **Dances**
 
-
 As a dancer through years of practice and study you have learned many different styles of dance. These style will lead you to many 
-
 great achievements and into the eyes of many a noble court. Whether it be dancing circles around an opponent, enthralling a crowd 
-
 with mystical performances, or shielding an ally from harm. Using a dance cost Ki points
 
-
 __Mystic Dance__ 1 Ki
-
 Your style is a slow yet captivating dance that entralls all who witness you. All targets
-
 who have their eyes on your must make a _Will Save_ against your _Performance_ + Dance DC
 
 _Critical Success_ The target is unaffected and aware you tried to charm it.
 
-
 _Success_ The target is unaffected but thinks your dance was something harmless instead of charm, 
-
 unless it identifies the spell.
-
 
 _Failure_ The target's attitude becomes friendly toward you. If it was friendly, it becomes helpful. 
 It can't use hostile actions against you.
-
 
 _Critical Failure_ The target's attitude becomes helpful toward you, and it can't use hostile actions 
 against you
 
 
-
 __War Dance__ (Bonus Action) 1 Ki
-
 As a wardancer you specialize in quick and aggressive movements. This makes you a blur of
-
 blades in melee and certain death to all those within your reach. You gain an Extra Attack
-
 until combat is over.
 
 __Shadow Dance__ 1 Ki
-
 You focus on producing illusions through dance to confuse your opponents and protect
-
 those close to you. Any hostile creature within 10 feet of you must a DC 12 + (Performance
-
 modifier) _Perception_ check. Any creature that fails has a -2 to hit as long as
-
 they remain within your dance radius.
 
-
 __**Wardancer Feats**__
-
 At 1st level and every 2 after that, you gain a wardancer class feat
 
 _**Skill Feats**__
 
 You gain skill feats at 1st level and every even level after that you
-
 gain a skill feat. Skill feats can be found in Chapter 5 and have the skill
-
 trait
 
 __**Skill Increases**__
 
 At 3rd level and every 2 after that, you gain a skill increase. You can may
-
 increase your proficiency in one skill, although you cannot exceed expert 
-
 proficiency. At level 7 you may increase skills to master proficiency, and at
-
 level 15 you may increase a master level skill to legendary.
 
-
 __**General Feats**__
-
 At 3rd level and every 4 after that you gain a general feat. General feats
-
 are listed in Chapter 5
 
-
 __**Ability Boosts**__
-
 At level 5 and every 5 after that, you boost four different ability scores. Ability scores
-
 at 20 or above only increase by 1.
 
-
 __**Expert Dancer**__ 5th
-
 Through hours of practice your dance style has started to favour your preferred weapon the Chakram. 
-
 Your proficiency of that category increases to expert and your Performance - Dance is now expert
-
 proficiency as well
 
-
 __**Battlefield Surveyor**__ 7th
-
 Whether taking stock of an enemy army or simply standing guard, you excel at observing your foes.
-
 Your proficiency rank for Perception increases to master. In addition you gain +2 to initiative
 
 making your faster to react to oncoming threats.
