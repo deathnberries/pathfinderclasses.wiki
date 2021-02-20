@@ -69,7 +69,9 @@ In addition you gain another ancestry feat at level 5 and every 4 after that.
 **INITIAL PROFICIENCIES**
 
 At 1st level, you gain a number of proficiencies that represent your basic training. These proficiencies are noted at the start of this class.
+
 **Side Step** (Reaction)
+
 _Trigger_ A creature targets you with an attack and you can see the attacker.
 _Requirements_ You are not grappled
 You quickly step to the side of an attack, add +2 AC against the attack
