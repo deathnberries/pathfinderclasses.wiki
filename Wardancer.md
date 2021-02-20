@@ -83,6 +83,7 @@ great achievements and into the eyes of many a noble court. Whether it be dancin
 with mystical performances, or shielding an ally from harm. Using a dance cost Ki points
 
 __Mystic Dance__ 1 Ki
+
 Your style is a slow yet captivating dance that entralls all who witness you. All targets
 who have their eyes on your must make a _Will Save_ against your _Performance_ + Dance DC
 
@@ -99,11 +100,13 @@ against you
 
 
 __War Dance__ (Bonus Action) 1 Ki
+
 As a wardancer you specialize in quick and aggressive movements. This makes you a blur of
 blades in melee and certain death to all those within your reach. You gain an Extra Attack
 until combat is over.
 
 __Shadow Dance__ 1 Ki
+
 You focus on producing illusions through dance to confuse your opponents and protect
 those close to you. Any hostile creature within 10 feet of you must a DC 12 + (Performance
 modifier) _Perception_ check. Any creature that fails has a -2 to hit as long as
