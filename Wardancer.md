@@ -18,7 +18,6 @@ __**Proficiencies**__
 **Perception** Expert in Perception
 
 **Skills** Trained in Acrobatics and Performance
-
 as well as a number of additional skills equal to 4 plus your Int modifier
 
 
