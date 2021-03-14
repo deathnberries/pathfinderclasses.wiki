@@ -25,17 +25,11 @@ as well as a number of additional skills equal to 3 plus your Int modifier
 __**Sudden Leap**__
 
 You make an impressive leap and swing while you soar. Make a Leap, High Jump, or 
-
 Long Jump and attempt one melee Strike at any point during your jump. Immediately
-
 after the Strike, you fall to the ground if you're in the air, even if you haven't
-
 reached maximum distance of your jump. If the distance you fall if no more than the
-
 height of your jump, you take no damage and land upright. When attempting a High Jump
-
 or Long Jump during a Sudden Leap, determine the DC using the Long Jump DC, and increase
-
 your maximum jump distance to double your Speed.
 
 | Level 	| Class Features                                                                  	|
@@ -87,8 +81,6 @@ At 1st level and every even numbered after that, you gain an artificer class fea
 **SKILL FEATS**
 
 At level 2 and every 2 after that, you gain a skill feat. Skill feats can be found in Chapter 5 and have the skill trait. You must be trained or better in the corresponding skill to select that feat.
-
-
 
 
 **GENERAL FEATS**
