@@ -1,4 +1,4 @@
-**Hit Dice** 1d10 per Wardancer level
+**Hit Dice** 1d10 per Dragoon level
 
 **Hit Points** at first level 10 + Constitution modifier
 
