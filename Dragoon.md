@@ -52,7 +52,7 @@ your maximum jump distance to double your Speed.
 | 15    	| Ability boost, evasion, Cloud Jump, skill increase                            	|
 | 16    	| Student of the Canon, Basic Fury                                                      |
 | 17    	| Cooperative Nature, Armor Mastery, skill increase         	                        |
-| 18    	| Magical Shorthand, Advanced Fury                                                     	|
+| 18    	| Fleet, Advanced Fury                                                                	|
 | 19    	| Toughness, Versatile Legend, skill increase                               	        |
 | 20    	| Ability boost, Advanced Fury, Streetwise                                           	|
 
