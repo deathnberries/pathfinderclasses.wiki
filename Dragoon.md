@@ -9,7 +9,7 @@
 
 __**Proficiencies**__
 
-**Armor** Unarmored defense and all armor
+**Armor** Trained in unarmored defense and all armor
 
 **Weapons** Trained in simple, advanced, and martial weapons
 
