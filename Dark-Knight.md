@@ -12,9 +12,9 @@ harmed, you chose to cleave the culprits in two so they do not harm
 anyone ever again. With your greatsword you became judge, jury and 
 executionner. You'll use fear, intimidation and the darkest art of 
 the divine magic you once wielded to strike fear into their hearts.
-You are a Death Knight.
+You are a Dark Knight.
 
-**Hit Dice** 1d10 per Death Knight level
+**Hit Dice** 1d10 per Dark Knight level
 
 **Hit Points** at first level 10 + Constitution modifier
 
