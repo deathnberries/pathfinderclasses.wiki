@@ -62,7 +62,7 @@ Phantasm, or an Illusion.
 | 19    	| General feat, unarmored mastery, skill increase                               	|
 | 20    	| Ability boost, mesmer feat, skill feat                                        	|
 
-| Level 	| Cantrips  1st  2nd  3rd  4th  5th  6th  7th  8th  9th  10th   |
+| Level 	| Cantrips  |1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th | 10th   |
 |-------	|---------------------------------------------------------------|
 | 1     	|    3       1    0    0    0    0    0    0    0    0    0     |
 | 2     	|    3       2    0    0    0    0    0    0    0    0    0     |
