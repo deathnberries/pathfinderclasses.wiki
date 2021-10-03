@@ -122,15 +122,17 @@ __Phantasmal Flurry__ May be used 3 times before requiring a short rest
 Make 2 normal attacks at your target, using normal multi-attack modifiers. For each attack that hits a Phantasm
 is conjured.
 
-__Phantasmal Riposte__ May be used 3 times before requiring a short rest
-**trigger** Activation of Sidestep
+__Phantasmal Riposte__  (Reaction) May be used 3 times before requiring a short rest
+
+_Trigger_ Activation of Sidestep
+
 
 Whenever your evade an attack using Sidestep a Phantasm is conjured and may take an Attack of Opportunity against
 your target.
 
 __**Mesmer Feats**__
 
-At 2nd level and every 2 after that, you gain a wardancer class feat
+At 2nd level and every 2 after that, you gain a mesmer class feat
 
 _**Skill Feats**__
 
