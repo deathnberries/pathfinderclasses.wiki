@@ -1,4 +1,4 @@
-**Hit Dice** 1d6 per Wardancer level
+**Hit Dice** 1d6 per Mesmer level
 
 **Hit Points** at first level 6 + Constitution modifier
 
