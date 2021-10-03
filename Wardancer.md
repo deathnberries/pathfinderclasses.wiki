@@ -41,7 +41,7 @@ _Ki_ pool is equal to 1/2 your level plus 2.
 | 7     	| Battlefield Surveyor, evasion, general feat, skill increase, weapon specialization    |
 | 8     	| Wardancer feat, skill feat                                                      	|
 | 9     	| Ancestry feat, skill increase, lightning reflexes, light armor expertise              |
-| 10    	| Wardancer feat, artificer feat, skill feat                                       	|
+| 10    	| Wardancer feat, skill feat                                                         	|
 | 11    	| General feat, juggernaut, field crafting, skill increase                        	|
 | 12    	| Wardancer feat, skill feat                                                      	|
 | 13    	| Ancestry feat, light armor expertise, skill increase, weapon specialization     	|
