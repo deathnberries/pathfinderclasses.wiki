@@ -1,0 +1,129 @@
+**Hit Dice** 1d6 per Wardancer level
+
+**Hit Points** at first level 6 + Constitution modifier
+
+**Hit Points at Higher Levels** 1d6 + Constitution modifier every level
+
+**Key Ability** Charisma
+
+__**Proficiencies**__
+
+**Armor** Unarmored
+
+**Weapons** Trained in Simple Weapons
+
+**Saving Throws** Trained in Fortitude and Reflex, Expert in Will
+
+**Perception** Trained in Perception
+
+**Skills** Trained in Acrobatics and Deception as well as a number of additional skills equal to 2 plus your Int modifier
+
+__**Illusory Fighter**__
+
+Some of your attacks as a Mesmer may conjure a Phantasm. A phantasm is essentially a clone of the caster
+with the following modifications. Each Phantasm has a modified health pool of 1/5th of the caster's current HP + CHA
+modifier. A phantasm may only make physical attacks against it's target and may not cast illusions of it's own. Roll
+these attacks as you normally would, but divide the total damage by 5. Phantasms may move in the same manner as your
+character would, and last 5 rounds each (the counter starting after the turn conjured) or until the end of combat.
+
+Some of your attacks as a Mesmer may conjure an Illusion. An Illusion is a projection of your physical form. 
+Illusions may not move or attack in any manner. They appear with 1/2 of your current HP + your CHA modifier. Illusions
+last until destroyed or the end of combat.
+
+
+Additionally whenever attacks are directed at the Mesmer, randomly determine if the attack will hit the Mesmer, a 
+Phantasm, or an Illusion.
+
+
+| Level 	| Class Features                                                                  	|
+|-------	|---------------------------------------------------------------------------------	|
+| 1     	| Ancestry and background, illusory Strikes, initial proficiencies, specialization      |
+| 2     	| Mesmer feat, skill feat                                                       	|
+| 3     	| General feat, ancestry feat, skill increase, specialty feat                     	|
+| 4     	| Evasion, mesmer feat, skill feat                                                      |
+| 5     	| Expert Mesmer, ability boost, ancestry feat, skill increase, specialty feat           |
+| 6     	| Mesmer feat, skill feat                                                       	|
+| 7     	| Battlefield Surveyor, evasion, general feat, skill increase, weapon specialization    |
+| 8     	| Mesmer feat, skill feat                                                       	|
+| 9     	| Ancestry feat, skill increase, lightning reflexes, unarmored expertise                |
+| 10    	| Mesmer feat, skill feat                                                          	|
+| 11    	| General feat, juggernaut, field crafting, skill increase                        	|
+| 12    	| Mesmer feat, skill feat                                                       	|
+| 13    	| Ancestry feat, unarmored expertise, skill increase, weapon specialization     	|
+| 14    	| Mesmer feat, skill feat                                                       	|
+| 15    	| Ability boost, specialty feat, evasion, general feat, skill increase            	|
+| 16    	| Mesmer feat, skill feat                                                       	|
+| 17    	| Ancestry feat, master craftsman, skill increase         	                        |
+| 18    	| Mesmer feat, skill feat                                                       	|
+| 19    	| General feat, unarmored mastery, skill increase                               	|
+| 20    	| Ability boost, mesmer feat, skill feat                                        	|
+
+
+
+**Class Features**
+
+You gain these abilities as a Mesmer. Abilities gained at higher levels list the levels at which you gain them next to the features’ names.
+
+
+**ANCESTRY AND BACKGROUND**
+
+In addition to the abilities provided by your class 1st level, you have the benefits of your selected ancestry and background, as described in Chapter 2.
+In addition you gain another ancestry feat at level 5 and every 4 after that.
+
+
+**INITIAL PROFICIENCIES**
+
+At 1st level, you gain a number of proficiencies that represent your basic training. These proficiencies are noted at the start of this class.
+
+**Side Step** (Reaction)
+
+_Trigger_ A creature targets you with an attack and you can see the attacker.
+_Requirements_ You are not grappled
+You quickly step to the side of an attack, add +2 AC against the attack
+
+**Illusory Strikes**
+
+As a Mesmer through years of practice and experimentation you have mastered the ability to manipulate light
+at a thought. In combat you may attack normally as the situation would allow, or you may instead make use one
+of the following Illusory Strikes.
+
+__Illusionary Feint__ May be used 1 time before requiring a short rest
+
+Instead of attacking normally you may make a feint. This attack deals no damage, but it does conjure 2 Illusions
+at your side. In addition for the next 5 turns attacks have an 80% chance to hit an illusion instead of you.
+
+__Phantasmal Flurry__ May be used 3 times before requiring a short rest
+
+Make 2 normal attacks at your target, using normal multi-attack modifiers. For each attack that hits a Phantasm
+is conjured.
+
+__Phantasmal Riposte__ May be used 3 times before requiring a short rest
+**trigger** Activation of Sidestep
+
+Whenever your evade an attack using Sidestep a Phantasm is conjured and may take an Attack of Opportunity against
+your target.
+
+__**Mesmer Feats**__
+
+At 2nd level and every 2 after that, you gain a wardancer class feat
+
+_**Skill Feats**__
+
+You gain skill feats at 1st level and every even level after that you
+gain a skill feat. Skill feats can be found in Chapter 5 and have the skill
+trait
+
+__**Skill Increases**__
+
+At 3rd level and every 2 after that, you gain a skill increase. You can may
+increase your proficiency in one skill, although you cannot exceed expert 
+proficiency. At level 7 you may increase skills to master proficiency, and at
+level 15 you may increase a master level skill to legendary.
+
+__**General Feats**__
+At 3rd level and every 4 after that you gain a general feat. General feats
+are listed in Chapter 5
+
+__**Ability Boosts**__
+At level 5 and every 5 after that, you boost four different ability scores. Ability scores
+at 20 or above only increase by 1.
