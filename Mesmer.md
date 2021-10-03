@@ -18,6 +18,10 @@ __**Proficiencies**__
 
 **Skills** Trained in Acrobatics and Deception as well as a number of additional skills equal to 2 plus your Int modifier
 
+**Spells**
+Trained in spell attack rolls for Illusion magic.
+Trained in spell DCs for Illusion magic.
+
 __**Illusory Fighter**__
 
 Some of your attacks as a Mesmer may conjure a Phantasm. A phantasm is essentially a clone of the caster
@@ -58,7 +62,28 @@ Phantasm, or an Illusion.
 | 19    	| General feat, unarmored mastery, skill increase                               	|
 | 20    	| Ability boost, mesmer feat, skill feat                                        	|
 
-
+| Level 	| Cantrips  1st  2nd  3rd  4th  5th  6th  7th  8th  9th  10th   |
+|-------	|---------------------------------------------------------------|
+| 1     	|    3       1    0    0    0    0    0    0    0    0    0     |
+| 2     	|    3       2    0    0    0    0    0    0    0    0    0     |
+| 3     	|    3       2    1    0    0    0    0    0    0    0    0     |
+| 4     	|    3       2    1    0    0    0    0    0    0    0    0     |
+| 5     	|    3       2    2    1    0    0    0    0    0    0    0     |
+| 6     	|    3       2    2    2    0    0    0    0    0    0    0     |
+| 7     	|    3       2    2    2    1    0    0    0    0    0    0     |
+| 8     	|    3       2    2    2    2    0    0    0    0    0    0     |
+| 9     	|    3       2    2    2    2    1    0    0    0    0    0     |
+| 10    	|    3       2    2    2    2    2    0    0    0    0    0     |
+| 11    	|    3       2    2    2    2    2    1    0    0    0    0     |
+| 12    	|    3       2    2    2    2    2    2    0    0    0    0     |
+| 13    	|    3       2    2    2    2    2    2    1    0    0    0     |
+| 14    	|    3       2    2    2    2    2    2    2    0    0    0     |
+| 15    	|    3       2    2    2    2    2    2    2    1    0    0     |
+| 16    	|    3       2    2    2    2    2    2    2    2    0    0     |
+| 17    	|    3       2    2    2    2    2    2    2    2    1    0     |
+| 18    	|    3       2    2    2    2    2    2    2    2    2    0     |
+| 19    	|    3       2    2    2    2    2    2    2    2    2    1     |
+| 20    	|    3       2    2    2    2    2    2    2    2    2    2     |
 
 **Class Features**
 
