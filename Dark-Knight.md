@@ -46,24 +46,35 @@ damage dealt (minimum of 2)
 
 | Level 	| Class Features                                                                  	|
 |-------	|---------------------------------------------------------------------------------	|
-| 1     	| Ancestry and background, initial proficiencies, Lie to Me, Attack of                  | 
-|               | Opportunity, Sudden Charge, Natural Ambition                                          |
-| 2     	| Cleric Dedication - Gorum, Titan Wrestler                                             |
+| 1     	| Ancestry and background, initial proficiencies, lie to me,                            | 
+|               | attack of opportunity, sudden Charge, natural ambition, dark knight feat              |
+| 2     	| Valtana's chosen, dark knight feat                                                    |
 | 3     	| Ancestry feat, skill increase, Bravery, Toughness                                 	|
-| 4     	| Arcane Sense, Basic Cleric Spellcasting                                               |
-| 5     	| ability boost, Haughty Obstinacy, skill increase, Weapon Mastery - Sword              |
-| 6     	| Powerful Leap, Basic Dogma                                                      	|
-| 7     	| Battlefield Surveyor, Fleet, skill increase                                           |
-| 8     	| Intimidating Glare, Divine Breadth                                               	|
-| 9     	| General Training, skill increase, Juggernaught, Multitalented, Ancestry Feat          |
-| 10    	| Quick Coercion, Combat Reflexes                                                      	|
-| 11    	| Fighter Expertise, Intimidating Prowess, skill increase                         	|
-| 12    	| Rapid Mantel, Expert Cleric Spellcasting                                              |
-| 13    	| Group Coercion, skill increase, Weapon Legend - Sword                           	|
-| 14    	| Glad-Hand, Advanced Dogma, Savage Critical                                            |
-| 15    	| Ability boost, Divine Guidance, Evasion, skill increase                            	|
-| 16    	| Quick Disguise, Whirlwind Strike                                                      |
-| 17    	| Lasting Coercion, Armor Mastery, skill increase         	                        |
-| 18    	| Magical Shorthand, Master Cleric Spellcasting                                       	|
-| 19    	| Toughness, Versatile Legend, skill increase                               	        |
-| 20    	| Ability boost, Advanced Fury, Armor Legend - Heavy                                         	|
+| 4     	| Arcane Sense, dark knight feat, skill feat                                            |
+| 5     	| ability boost, Haughty Obstinacy, skill increase, Weapon Expertise - Katana & Nodachi |
+| 6     	| Powerful Leap, living dead                                                      	|
+| 7     	| Battlefield Surveyor, Fleet, skill increase, general feat                             |
+| 8     	| Intimidating Glare, lightning reflexes                                             	|
+| 9     	| General feat, skill increase, juggernaught, multitalented, ancestry feat              |
+| 10    	| Quick coercion, combat reflexes                                                      	|
+| 11    	| Dark Knight Expertise, Intimidating Prowess, skill increase                         	|
+| 12    	| Rapid Mantel, blade of retribution                                                    |
+| 13    	| Group Coercion, skill increase, Weapon Legend - Katana & Nodachi                      |
+| 14    	| Glad-Hand, vengeful strike, savage critical                                           |
+| 15    	| Ability boost, evasion, skill increase                                         	|
+| 16    	| Quick Disguise, whirlwind Strike                                                      |
+| 17    	| Lasting Coercion, armor mastery, skill increase         	                        |
+| 18    	| Fearsome brute, Legendary Dark knight                                            	|
+| 19    	| Toughness, versatile Legend, skill increase                               	        |
+| 20    	| Ability boost, advanced fury, Armor Legend - Heavy                                   	|
+
+
+__**Living Dead**__
+
+Once per long rest, if an attack were to bring you below 1 health, ignore any damage past what would
+bring you to 0 or below
+
+__**Blade of Retribution**__
+
+You call upon divine power and make a weapon attack against your target. The strike deals two extra weapon
+damage dice if Valtana seeks their death.
