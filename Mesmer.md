@@ -56,11 +56,11 @@ Phantasm, or an Illusion.
 | 13    	| Ancestry feat, unarmored expertise, skill increase, weapon specialization     	|
 | 14    	| Illusion of life, skill feat                                                       	|
 | 15    	| Ability boost, specialty feat, evasion, general feat, skill increase            	|
-| 16    	| Mesmer feat, skill feat                                                       	|
+| 16    	| Blink, skill feat                                                              	|
 | 17    	| Ancestry feat, master craftsman, skill increase         	                        |
-| 18    	| Mesmer feat, skill feat                                                       	|
+| 18    	| Mind Stab, skill feat                                                       	        |
 | 19    	| General feat, unarmored mastery, skill increase                               	|
-| 20    	| Ability boost, mesmer feat, skill feat                                        	|
+| 20    	| Ability boost, chaos storm, skill feat                                        	|
 
 | Level 	| Cantrips - 1st - 2nd - 3rd - 4th - 5th - 6th - 7th - 8th - 9th - 10th   |
 |-------	|---------------------------------------------------------------|
@@ -185,3 +185,23 @@ your spell DC. If the target fails the check, it is now confused.
 __**Illusion of Life**__
 Upon receiving damage that would put you at or below 0 health, an illusion is cast in a radius of 60ft around you.
 To those caught in your illusion everything seems real, ie takes and deals damage as normal. For 5 turns, or 1 minute
+of time in game passes, you may not drop below 1 hit point. This ability does not work on creature that can see through
+illusions.
+
+__**Blink**__ May be used 3 times per long rest period
+Opening up a tear in space and time, you connect to points next to each other and take a step though the tear. To others
+it appears as if you are teleporting from one spot to another.
+-Choose a spot up to 30ft away and teleport to that spot.
+
+__**Mind Stab**__
+Make an attack as normal on your target. If your attack damages your target, it must immediately make a will save against
+your spell DC. If the target fails the save it is now paralyzed.
+
+__**Chaos Storm**__ This is your 10th level spell
+Create a storm that rips apart reality and decimates any target friend or foe caught within it.
+Range 60ft
+Diameter 15ft
+Duration 3 turns
+Any target within the spells diameter takes 10d8 damage, and must make a DC 30 will save. Any creature that fails
+takes 2d10 physic damage per turn for 3 turns, as it witnesses the horror of reality being torn asunder and rebuilt.
+In addition all targets within the storm are slowed to 1/2 of their movement speed, and may not run.
