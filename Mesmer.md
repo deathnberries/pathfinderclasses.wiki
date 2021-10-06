@@ -42,19 +42,19 @@ Phantasm, or an Illusion.
 | Level 	| Class Features                                                                  	|
 |-------	|---------------------------------------------------------------------------------	|
 | 1     	| Ancestry and background, illusory Strikes, initial proficiencies, specialization      |
-| 2     	| Mesmer feat, skill feat                                                       	|
+| 2     	| Phantasmal Retreat, skill feat                                                       	|
 | 3     	| General feat, ancestry feat, skill increase, specialty feat                     	|
-| 4     	| Evasion, mesmer feat, skill feat                                                      |
+| 4     	| Evasion, Expert Phantasm, skill feat                                                  |
 | 5     	| Expert Mesmer, ability boost, ancestry feat, skill increase, specialty feat           |
-| 6     	| Mesmer feat, skill feat                                                       	|
+| 6     	| Expert Illusionist, skill feat                                                       	|
 | 7     	| Battlefield Surveyor, evasion, general feat, skill increase, weapon specialization    |
-| 8     	| Mesmer feat, skill feat                                                       	|
+| 8     	| Teleport Strike, skill feat                                                       	|
 | 9     	| Ancestry feat, skill increase, lightning reflexes, unarmored expertise                |
-| 10    	| Mesmer feat, skill feat                                                          	|
+| 10    	| Spatial Distortion, skill feat                                                      	|
 | 11    	| General feat, juggernaut, field crafting, skill increase                        	|
-| 12    	| Mesmer feat, skill feat                                                       	|
+| 12    	| Mind Slash, skill feat                                                        	|
 | 13    	| Ancestry feat, unarmored expertise, skill increase, weapon specialization     	|
-| 14    	| Mesmer feat, skill feat                                                       	|
+| 14    	| Illusion of life, skill feat                                                       	|
 | 15    	| Ability boost, specialty feat, evasion, general feat, skill increase            	|
 | 16    	| Mesmer feat, skill feat                                                       	|
 | 17    	| Ancestry feat, master craftsman, skill increase         	                        |
@@ -82,8 +82,8 @@ Phantasm, or an Illusion.
 | 16    	|    3    ----------   2  ----  2  ----  2  ----  2  ---  2  ---  2  ----  2  ----  2  ---  0  ----  0     |
 | 17    	|    3    ----------   2  ----  2  ----  2  ----  2  ---  2  ---  2  ----  2  ----  2  ---  1  ----  0     |
 | 18    	|    3    ----------   2  ----  2  ----  2  ----  2  ---  2  ---  2  ----  2  ----  2  ---  2  ----  0     |
-| 19    	|    3    ----------   2  ----  2  ----  2  ----  2  ---  2  ---  2  ----  2  ----  2  ---  2  ----  1     |
-| 20    	|    3    ----------   2  ----  2  ----  2  ----  2  ---  2  ---  2  ----  2  ----  2  ---  2  ----  2     |
+| 19    	|    3    ----------   2  ----  2  ----  2  ----  2  ---  2  ---  2  ----  2  ----  2  ---  2  ----  0     |
+| 20    	|    3    ----------   2  ----  2  ----  2  ----  2  ---  2  ---  2  ----  2  ----  2  ---  2  ----  1*    |
 
 **Class Features**
 
@@ -154,3 +154,34 @@ are listed in Chapter 5
 __**Ability Boosts**__
 At level 5 and every 5 after that, you boost four different ability scores. Ability scores
 at 20 or above only increase by 1.
+
+__**Phantasmal Retreat*__
+A phantasm takes your place and may teleport up to 20ft away and are hidden as though stealthed.
+
+__**Expert Phantasms**__
+Your skill at creating Phantasms rivals those of any expert. Phantasms are now conjured with 2/5 of your current HP
++ Cha modifier
+
+__**Expert Mesmer**__
+Your spell attack modifier and spell DC modifier are now expert.
+
+__**Expert Illusionist**__
+Your illusions are a work of art. To the untrained eye it's as if they were real.
+When an attack is directed at you there is a 50% chance the attack will hit an illusion before a phantasm 
+or your actual body.
+
+__**Teleport Strike**_
+Make a ranged attack with a thrown weapon. You are teleported to the spot where the weapon lands regardless
+if it sticks into your target or bounces off of a wall.
+
+__**Spatial Distortion**__
+Through your mastery of Illusion magic, your have learned how to focus a spatial distortion around your weapon.
+Your melee attacks are now considered magical.
+
+__**Mind Slash**__ May be used 2 times per long rest period
+Make an attack as normal against your target. If your target takes damage, they must roll a will save against
+your spell DC. If the target fails the check, it is now confused.
+
+__**Illusion of Life**__
+Upon receiving damage that would put you at or below 0 health, an illusion is cast in a radius of 60ft around you.
+To those caught in your illusion everything seems real, ie takes and deals damage as normal. For 5 turns, or 1 minute
