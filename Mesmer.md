@@ -159,8 +159,8 @@ __**Phantasmal Retreat*__
 A phantasm takes your place and may teleport up to 20ft away and are hidden as though stealthed.
 
 __**Expert Phantasms**__
-Your skill at creating Phantasms rivals those of any expert. Phantasms are now conjured with 2/5 of your current HP
-+ Cha modifier
+Your skill at creating Phantasms rivals those of any expert. Phantasms are now conjured with 2/5 of your current
+HP + Cha modifier
 
 __**Expert Mesmer**__
 Your spell attack modifier and spell DC modifier are now expert.
