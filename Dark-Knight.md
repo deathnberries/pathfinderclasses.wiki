@@ -1,11 +1,11 @@
 There are no orders of Dark Knights in the world like there are of Paladins. Instead Valtana doesn't choose servants like normal gods would, she's not interested in a zealot running around spreading her word, she instead chooses exceptional people to serve as Dark Knights with the purpose of hunting and killing monsters, such as Hydras and Beholders, which are thought to be created by the nightmares of The Dead God. In her eyes nightmares of The Dead God are a threat upon the balance of the world, and thus those chosen to be Dark Knights are tasked with hunting down creatures and servants of The Dead God.
 
 
-**Hit Dice** 1d10 per Dark Knight level
+**Hit Dice** 1d12 per Dark Knight level
 
-**Hit Points** at first level 10 + Constitution modifier
+**Hit Points** at first level 12 + Constitution modifier
 
-**Hit Points at Higher Levels** 1d10 + Constitution modifier every level
+**Hit Points at Higher Levels** 1d12 + Constitution modifier every level
 
 **Key Ability** Strength
 
